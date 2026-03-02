@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Простая анимация</string>
+    <string name="sun">Солнце</string>
+    <string name="sky">Небо</string>
+    <string name="grass">Трава</string>
+    <string name="cloud">Облако</string>
+    <string name="ball">Мячик</string>
+</resources>
